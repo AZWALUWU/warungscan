@@ -1,0 +1,16 @@
+name = "warungscan-api"
+main = "worker/index.ts"
+compatibility_date = "2026-11-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "warungscan"
+database_id = "b0a2d54b-b281-4250-b5b2-d2e6c8cb532e"
+migrations_dir = "migrations"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+[observability]
+enabled = true
